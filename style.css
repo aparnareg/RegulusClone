@@ -1,0 +1,98 @@
+.hero-section {
+    background-image: url(Assets/Headerimg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 800px;
+}
+
+.team-image-wrapper {
+    width: 450px;
+    height: 450px;
+    margin: auto;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+}
+
+.teamInfoImage {
+    background-image: url(Assets/team.jpg);
+    width: 100%;
+    height: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0px;
+    /* z-index: -1; */
+}
+
+.teamInfo {
+    margin: 90px;
+}
+
+.teamInfo hr {
+    width: 70px;
+}
+
+.infoWelcome {
+    font-weight: 300;
+}
+
+.directorCard {
+    margin: 10px 20px;
+}
+
+.digitalTransformationSection {
+    background-color: rgb(245, 243, 243);
+    margin: 40px 0px;
+}
+
+.digitalContent {
+    margin: 30px 100px 30px 300px ;
+}
+
+.digitalContentImage {
+    margin: 50px 250px 50px 5px ;
+    
+}
+
+.section {
+    background-color: #02022b ;
+    padding: 100px;
+    
+}
+
+.kpi p{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+   margin-right: 100px;
+   margin-left: -20px;
+   margin-top: 10px;
+} 
+
+.clientLogoSec {
+    background-image: url(Assets/client-bg.png);
+    padding-bottom: 70px;
+    padding-top: 30px;
+}
+
+.clientLogoSecHead {
+padding-top: 30px;
+text-align: center;
+
+}
+
+.clientLogo img {
+    width: 150px;
+}
+
+.contactSec {
+   margin-top: 100px;
+}
+
+.headOffice {
+    margin-right: 100px;
+}
+
+.enquiryForm {
+    width: 60%;
+}
